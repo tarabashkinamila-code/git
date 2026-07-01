@@ -3,3 +3,4 @@ git init - creation of the local repositery (hidden folder .git)
 git add file_dir_name_or_. - tracking of changes
 git commit -m 'commentry' - fixes and makes comments from index into local repositroy
 
+git remote add origin repo_link - links the local repository with remote repository and calls this lik "oring"
